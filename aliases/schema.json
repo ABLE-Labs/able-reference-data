@@ -40,6 +40,27 @@
       ],
       "description": "Code in the NOTABLE-96 Neon device library"
     },
+    "app_notable": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Labware key in the NOTABLE app (spaces kept). Omitted when not recorded"
+    },
+    "neon_suitable": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Code in the SUITABLE Neon device library. Omitted when not recorded"
+    },
+    "old_keys": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Retired reference keys that now resolve to ref_key; saved protocols may still use them"
+    },
     "product_code": {
       "type": [
         "string",
