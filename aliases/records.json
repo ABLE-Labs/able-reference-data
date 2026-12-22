@@ -1071,7 +1071,7 @@
   {
     "kind": "labware",
     "ref_key": "96Well200uLPCRPlate_Bio-Rad_HSP9601",
-    "neon_notable": "biorad_96_pcr_plate_hsp9601",
+    "neon_notable": null,
     "neon_notable96": null,
     "app_notable": "96 Well 200uL PCR Plate_Bio-Rad_HSP9601",
     "product_code": null,

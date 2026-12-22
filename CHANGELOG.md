@@ -10,6 +10,7 @@
 ### Changed
 - labware: `pcr-plate` hidden (show=false) until it is measured again (depth is larger than height)
 - labware: product names cleaned up (leading spaces removed on 4 records; NEST 402501 name now matches its key)
+- aliases: NOTABLE Neon code removed from the Bio-Rad HSP9601 row (`biorad_96_pcr_plate_hsp9601` is in one site configuration only, not in the device default library)
 
 ### Removed
 - labware: two duplicate BL-6078 records; their keys are kept as `old_keys` of the BL-6078 alias
